@@ -6,11 +6,14 @@ HEMA Heroes spielt in Wien und Niederösterreich in der Zeit zwischen etwa 1350 
 Auch Aberglaube und Zauberei kommen in realistischer Form im Spiel vor, da sie auch im Alltag der Menschen und damit in der Motivation ihres Handelns eine große Rolle gespielt haben. 
 
 # Grafik
-Die Grafik orientiert sich an mittelalterlichen Holzschnitten, ist spärlich gefärbt und in großen Teilen schwarzweiß bzw. Sepia. Der Grafikstil ist einzigartig und sofort wieder erkennbar. Zum Teil werden Original-Holzschnitte verwendet – es ist von einem Ablauf des Urheberrechtsschutzes auszugehen, das muss jedenfalls geprüft werden. Zusätzliche Bilder sind stilistisch den originalen angepasst.
+Die Grafik orientiert sich an mittelalterlichen Holzschnitten, ist spärlich gefärbt und in großen Teilen schwarzweiß bzw. Sepia. Der Grafikstil ist einzigartig und sofort wieder erkennbar. Zum Teil werden Original-Holzschnitte verwendet – es ist von einem Ablauf des Urheberrechtsschutzes auszugehen, das muss jedenfalls geprüft werden. Zusätzliche Bilder sind stilistisch den Originalen angepasst.
 Animationen im Rahmen der Ereignisse sind einfach gehalten. Taktischer Kampf wird aus der Draufsicht gezeigt, Figuren und Umgebung sind klar und einfach gezeichnet; ebenfalls in schwarzweiß, nur Blut erscheint als roter, nachdunkelnder Fleck.
 
 # Musik
 Auch die Musik ist der Zeit entsprechend und wird an den Ort der Handlung angepasst (Höfisch, bäuerlich, martialisch …).
+
+# Technik
+Das Spiel wird auf Basis von Python programmiert, mit Einsatz von pygame und Einbindung von ren'py.
 
 # Gameplay
 ## Karte
