@@ -10,7 +10,7 @@ Mögliche relevante Fertigkeitsgruppen für HEMA Heroes wären:
 
 **Fernkampf** (Werfen, Bogen, Armbrust, …)
 
-**Atlethik** (Ausweichen, Abrollen, Akrobatik, …)
+**Athletik** (Ausweichen, Abrollen, Akrobatik, …)
 
 **Handwerk** (Holzbearbeitung, Schmieden, Steinmetz, …) – hiermit kann der Protagonist abseits seiner fechterischen Ambitionen einen Lebensunterhalt verdienen
 
