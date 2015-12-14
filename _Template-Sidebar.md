@@ -1,0 +1,1 @@
+This is a Sidebar about Templates
