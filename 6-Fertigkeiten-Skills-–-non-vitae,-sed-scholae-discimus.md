@@ -4,25 +4,25 @@ Dem entsprechend wollen wir wenige relevante Fertigkeiten so weit wie möglich f
 
 Mögliche relevante Fertigkeitsgruppen für HEMA Heroes wären:
 
-*** Ringen** (als martialische Spiel, kann man bei Kampfskills durchaus grob differenzieren)
+** Ringen** (als martialische Spiel, kann man bei Kampfskills durchaus grob differenzieren)
 
-*** Melée** (mögliche Qualitäten: Schwert, Langes Messer, Dolch, Speer, …)
+** Melée** (mögliche Qualitäten: Schwert, Langes Messer, Dolch, Speer, …)
 
-*** Fernkampf** (Werfen, Bogen, Armbrust, …)
+** Fernkampf** (Werfen, Bogen, Armbrust, …)
 
-*** Atlethik** (Ausweichen, Abrollen, Akrobatik, …)
+** Atlethik** (Ausweichen, Abrollen, Akrobatik, …)
 
-*** Handwerk** (Holzbearbeitung, Schmieden, Steinmetz, …) – hiermit kann der Protagonist abseits seiner fechterischen Ambitionen einen Lebensunterhalt verdienen
+** Handwerk** (Holzbearbeitung, Schmieden, Steinmetz, …) – hiermit kann der Protagonist abseits seiner fechterischen Ambitionen einen Lebensunterhalt verdienen
 
-*** Kunst** (Singen, Schnitzen, Lieben, Flötenspiel, …)
+** Kunst** (Singen, Schnitzen, Lieben, Flötenspiel, …)
 
-*** Natur** (Reiten, Überleben, Jagen, Fischen, …)
+** Natur** (Reiten, Überleben, Jagen, Fischen, …)
 
-*** Gosse** (Diebstahl, Beschatten, Einbruch, …)
+** Gosse** (Diebstahl, Beschatten, Einbruch, …)
 
-*** Kunde** (Heilkunde, Pflanzenkunde, Geschichte, Heraldik, …)
+** Kunde** (Heilkunde, Pflanzenkunde, Geschichte, Heraldik, …)
 
-*** Sprachen** (Muttersprache, Lesen/Schreiben, Latein, …)
+** Sprachen** (Muttersprache, Lesen/Schreiben, Latein, …)
 
 
 > … Kapitel wird noch weiter ausgearbeitet
