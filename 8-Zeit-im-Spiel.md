@@ -1,3 +1,3 @@
-# 7 Zeit im Spiel
+# 8 Zeit im Spiel
 xxx
 > … Kapitel wird noch weiter ausgearbeitet
