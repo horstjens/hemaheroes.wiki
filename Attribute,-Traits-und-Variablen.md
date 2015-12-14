@@ -88,8 +88,8 @@ nht (male oder female) +/- Trait = ht
 
 ## 2.4.1 norm. Körpergewicht (nkg)
 [Sum] Beschreibt das ideale Körpergewicht eines Protagonisten, beruhend auf dessen Körpergröße (ht). Die Formel zur Berechnung von nkg ist bei Männern und Frauen leicht unterschiedlich:
-nkg male = ht x ht x 23
-nkg female = ht x ht x 22
+* nkg male = ht x ht x 23
+* nkg female = ht x ht x 22
 Nachdem wir nkg für den Protagonisten berechnet haben, ermitteln wir noch zwei Gewichts-Komponenten, die im Weiteren auf das Körpergewicht und somit auf das Corpus-Attribut einwirken. Dies sind die 
 **Muskelmasse (%mm)**  45%;  35% und der 
 **Körperfett-Anteil (%kf)**  15%;  25% (%-Werte wurden zur einfacheren Berechnung leicht modifiziert), wobei bei beiden Geschlechtern noch 40% für weniger spielrelevante Gewichtskomponenten (wie Knochen, Haut, Organe …) übrig bleiben (%rest). Da Muskelmasse (mm) und Körperfett (kf)dynamische Werte sind, die sich im Laufe des Lebens unseres Protagonisten verändern werden, addieren und subtrahieren wir bei Bedarf nur bei diesen Aspekten und summieren sie mit den restlichen 40% zu einem aktuell Körpergewicht (kg), respektive zum upge­dateten Corpus-Wert. Sollten in einem zukünftigen Ausbau-Stadium des Spiels weitere Körperkomponenten von Bedeutung sein, seien hier noch Skelett/Knochen (12% des nkg), Haut (6% des nkg) und Blut (8% des nkg) erwähnt.
