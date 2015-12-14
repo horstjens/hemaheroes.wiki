@@ -110,8 +110,7 @@ Wie bereits oben erwähnt, ergibt (nkg) x (%mm) die normale Muskelmasse (nmm), z
 [Sum] Ein erkleckliches Maß an Körperfett ist prinzipiell keine schlechte Sache, da Fettpolster einerseits Energie für Zeiten der Not speichern und zum Anderen verletzliche Organe und Blutgefäße vor Verletzungen schützen. Doch führt ein Übermaß zu Einschränkungen des Bewegungsapparats und gesundheitlichen Problemen, während ein Mangel an Fettgewebe weniger Schutz vor Umwelteinflüssen wie Kälte oder kinetischer Energie bedeutet. 
 Wie bereits oben erwähnt, ergibt (nkg) x (%kf) das normale Körperfett (nkf), zu welchem Trait-Anomalien, Hallmarks oder andere (temporäre oder permanente) verändernde Werte addiert oder subtrahiert werden (nkf +/- Traits = kf).
 
-> _Beispiel: unsere Protagonistin Nothburga war im Kloster aber auch gottgefälligem Fasten unterworfen, was ihren Körperfettanteil reduziert hat. Hier nehmen wir das zuvor errechnete Normalgewicht (nkg) von 63 und errechnen den Normal-_
-> _Körperfettanteil (nkg x %kf = nkf oder 63 x 0,25 = 15). Durch das Fasten hat sie ganze 5 kg weniger Körperfett-Anteil, was sie fast gespenstisch erscheinen lässt (nkf +/- Traits = kf oder 15 - 5 = 10)._
+> _Beispiel: unsere Protagonistin Nothburga war im Kloster aber auch gottgefälligem Fasten unterworfen, was ihren Körperfettanteil reduziert hat. Hier nehmen wir das zuvor errechnete Normalgewicht (nkg) von 63 und errechnen den Normal-Körperfettanteil (nkg x %kf = nkf oder 63 x 0,25 = 15). Durch das Fasten hat sie ganze 5 kg weniger Körperfett-Anteil, was sie fast gespenstisch erscheinen lässt (nkf +/- Traits = kf oder 15 - 5 = 10)._
 
 ## 2.4.4  Körpergewicht (kg)
 [DyW] Da sich das Körpergewicht des Protagonisten im Spiel öfters ändern wird (Hungersnot, Völlerei, Training, Krankheit, Amputation, …), addieren oder subtrahieren wir norm-abweichende Faktoren (Körperfett bzw. Muskelmasse) zu unserem nkg-Wert und erhalten so das aktuelle kg – den Grund-Faktor für Corpus-Attribute, der u.a. auch zur Berechnung von Agilitas-Werten benötigt wird.
@@ -123,7 +122,7 @@ Wie bereits oben erwähnt, ergibt (nkg) x (%kf) das normale Körperfett (nkf), z
 
 > _Beispiel: Nothburga‘s Fitness-Faktor beträgt, da sie ihr Leben lang eher kränklich war, (nff - Trait „Känklich“ = ff oder 12 -1 = 11) den Wert 11._
 
-# 3 Grund-Attribute
+# 3 Attribute
 Folgende Überlegungen haben zum derzeitigen Attributs-Kanon geführt: Ein Protagonist sollte (so er kein ätherisches Wesen ist) über einen Körper (Corpus) verfügen, mit dem er mit seiner Umwelt interagiert. Um kinetische Impulse austeilen und einstecken zu können, bedarf es eines Wertes **(Corpus/Aktiv)** für die auf der Masse des Protagonisten fußenden kinetischen „Angriffsenergie“ und eines Widerstand-Wertes **(Corpus/Passiv)** um solchen Energien widerstehen zu können. Des Weiteren benötigen wir die Befähigung des Protagonisten, sich in dieser Umwelt mit einem bestimmten Tempo zu bewegen **(Agilitas/Motus)** – im Fall des Homo Sapiens ist die Fortbewegungsart mit den Beinen gekoppelt – und einen Wert, der die Koordination, Reaktion, Balance und Flexibilität des Körpers spiegelt **(Agilitas/Dexteria)**, sprich das Tun (der Hände) abseits des Fortbewegens. Der Geist **(Mens)** repräsentiert das Innenleben und die mentale Kapazität des Protagonisten, seinen IQ, sein Erinnerungsvermögen, seine Lernfähigkeit und seine Konzentrationsfähigkeit. Die Wahrnehmung **(Sentio)** summiert die perzeptiven Kapazitäten des Protagonisten, seine Sinne (Sehen, Hören, Tasten, Riechen, Schmecken, …). Die inhärenten Kommunikations-Aspekte und Persönlichkeitsmerkmale werden schlussendlich im Attribut „Persona“ erfasst, wobei grundsätzlich zwischen charmanten **(Persona/Sympathie)** und dominanten **(Persona/Dominanz)** Anwendungen diese Attributs unterschieden werden kann. 
 
 Da in HEMA Heroes vorab kein übernatürlicher Content vorkommen wird, ist ein Seelen-Attribut **(Anima)** nicht 
@@ -304,6 +303,7 @@ Unter **Granulation** versteht man die schrittweise Abstufung zwischen Werten od
 Eine **Dichotomie** ist in unserem Fall ein binärer Wert, in dem die beiden Polarisierungen von einer Granulation und einem Mittelwert getrennst sind.
 
 # 5 Traits
+Traits sind individualisierende Modifikationen von Charakter-Werten.
 großwüchsig/kleinwüchsig
 schlank/fett
 schwächlich/kräftig
