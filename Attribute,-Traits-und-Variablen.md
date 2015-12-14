@@ -1,53 +1,53 @@
-# 1 Protagonisten-Templates 
-### (Geschlecht und Ethnie)
-Die erste Entscheidung im Spiel ist, welche Art von Figur der Spieler durch die Welt von HEMA Heroes steuern möchte. Vorerst besteht die Auswahl nur zwischen einem männlichen oder einem weiblichen Protagonisten (der Begriff Protagonist wird im Weiteren für beide Geschlechter verwendet). Ein Ausbau der Auswahlmöglichkeiten in einem zukünftigen Stadium des Game-Designs mag auch verschiedene Ethnien (Germanisch, Slawisch, Ungarisch, Jüdisch, Zigeuner, …) beinhalten, welche leicht veränderte Anfangswerte aufweisen können. Eine weitere denkbare „Pattern“ wäre auch Religion (Christlich, Heidnisch, Gottlos, …), welche sich jedoch hauptsächlich auf soziale und übernatürliche Ereignisse im Spiel auswirkt. Die Anfangs-Stats repräsentieren Durchschnittswerte, welche im Zuge der Individualisierung des Protagonisten und im Spielverlauf noch Veränderungen erfahren können. Grundsätzlich versuchen die Werte so weit wie möglich der Realität Rechnung zu tragen, was eine Heterogenität von Werten zwischen Mann und Frau impliziert. Es lebe der kleine Unterschied!
+# 1 Templates 
+### Geschlecht und Ethnie
+Die erste Entscheidung im Spiel ist, welche Art von Figur der Spieler durch die Welt von HEMA Heroes steuern möchte. Vorerst besteht die Auswahl nur zwischen einem männlichen oder einem weiblichen Protagonisten (der Begriff Protagonist wird im Weiteren für beide Geschlechter verwendet). Ein Ausbau der Auswahlmöglichkeiten in einem zukünftigen Stadium des Game-Designs mag auch verschiedene Ethnien (Germanisch, Slawisch, Ungarisch, Jüdisch, Zigeuner, …) beinhalten, welche leicht veränderte Anfangswerte aufweisen können. Eine weitere denkbare „Template“ wäre auch Religion (Christlich, Heidnisch, Gottlos, …), welche sich jedoch hauptsächlich auf soziale und übernatürliche Ereignisse im Spiel auswirkt. Die Anfangs-Stats repräsentieren Durchschnittswerte, welche im Zuge der Individualisierung des Protagonisten und im Spielverlauf noch Veränderungen erfahren können. Grundsätzlich versuchen die Werte so weit wie möglich der Realität Rechnung zu tragen, was eine Heterogenität von Werten zwischen Mann und Frau impliziert. Es lebe der kleine Unterschied!
 
 
-## 1.1 Mann
+## 1.1 Template: Mann
 Die unmodifizierten Anfangswerte für den gewöhnlichen Mann sind:
 * 	Körpergröße (ht): 1,75 m
 * 	Arm-Reichweite (rw: ht x 0,4): 0,7 m
 * 	norm. Körpergewicht (nkg): 70 kg (male ht x ht x 23)
-* Corpus/Passiv (Stamina): 8,0 [kg + (kg x kf)]
+* CORPUS/Passiv (Stamina): 8,0 [kg + (kg x kf)]
 * 	Körperfett-Faktor (kf): x 0,15
-* Corpus/Aktiv (Stärke/Traglast): 10,2 (= 102 kg) [kg + (kg x mm]
+* CORPUS/Aktiv (Stärke/Traglast): 10,2 (= 102 kg) [kg + (kg x mm]
 * 	Muskelmasse-Faktor (mm): x 0,45
-* Agilitas/Motus: 10,5 (km/h Dauerlauf = 2,9 m/s)
+* AGILITAS/Motus: 10,5 (km/h Dauerlauf = 2,9 m/s)
 * 	-> Schrittlänge (sl) x Fitness-Faktor (ff)
 * 	Schrittlänge (sl = ht x 0,5): 0,88 m
 * 	Fitness-Faktor: x 12
 * 	Wandern (x 0,5): 5,3 km/h; 1,5 m/s
 * 	Sprint (x 2): 21 km/h; 6 m/s
 * 	Kriechen (x 0,2): 2,1 km/h; 0,6 m/s
-* Agilitas/Dextera: 10 (ndex)
-* Mens (IQ): 10
-* Sentio (Wahrnehmung): 12
-* Persona/Sympathie (Charme): 4
-* Persona/Autorität (Dominanz): 6
-* Anima (die Seele): 4
+* AGILITAS/Dextera: 10 (ndex)
+* MENS (IQ): 10
+* SENTIO (Wahrnehmung): 12
+* PERSONA/Sympathie (Charme): 4
+* PERSONA/Autorität (Dominanz): 6
+* ANIMA (die Seele): 4
 
-## 1.2 Frau
+## 1.2 Template: Frau
 Die unmodifizierten Anfangswerte für die gewöhnliche Frau sind:
 * Körpergröße (ht): 1,6 m 
 * 	Arm-Reichweite (rw: ht x 0,4): 0,64 m
 * 	norm. Körpergewicht (nkg): 56 kg (female ht x ht x 22)
-* Corpus/Passiv (Stamina): 7,0 [kg + (kg x kf)]
+* CORPUS/Passiv (Stamina): 7,0 [kg + (kg x kf)]
 * 	Körperfett-Faktor (kf): x 0,25
-* Corpus/Aktiv (Stärke/Traglast): 7,5 (=75 kg) [kg + (kg x mm)]
+* CORPUS/Aktiv (Stärke/Traglast): 7,5 (=75 kg) [kg + (kg x mm)]
 * 	Muskelmasse-Faktor (mm): x 0,35
-* Agilitas/Motus: 9,6 (km/h Dauerlauf = 2,7 m/s)
+* AGILITAS/Motus: 9,6 (km/h Dauerlauf = 2,7 m/s)
 * 	-> Schrittlänge (sl) x Fitness-Faktor (ff)
 * 	Schrittlänge (sl = ht x 0,5): 0,8 m
 * 	Fitness-Faktor: x 12
 * 	Wandern (x 0,5): 4,8 km/h; 1,4 m/s
 * 	Sprint (x 2): 19,2 km/h; 5,4 m/s
 * 	Kriechen (x 0,2): 1,9 km/h; 0,5 m/s
-* Agilitas/Dextera: 10 (ndex)
-* Mens (IQ): 10
-* Sentio (Wahrnehmung): 13
-* Persona/Sympathie (Charme): 6
-* Persona/Autorität (Dominanz): 4
-* Anima (die Seele): 6
+* AGILITAS/Dextera: 10 (ndex)
+* MENS (IQ): 10
+* SENTIO (Wahrnehmung): 13
+* PERSONA/Sympathie (Charme): 6
+* PERSONA/Autorität (Dominanz): 4
+* ANIMA (die Seele): 6
 
 # 2 Relevante Grundwerte
 Obwohl der Ruf zu einem einfachen, Werte-losen, rein beschreibenden Attributs-System laut geworden ist, kommt man IMHO nicht um ein numerisches System herum, auch wenn dieses nur im unsichtbaren Hintergrund des Spiels existiert. Da ein großer, mittelstarker Homo Sapiens in keinster Weise einem großen, mittelstarken Braunbären entspricht und es noch eine Vielzahl an Zwischenstufen, was Muskelkraft, Beweglichkeit oder Stamina beider beschriebenen Wesen gibt, d.h. eine höhere „Granulation“ nebst Vergleichbarkeit der verschiedenen Eigenschaften vonnöten ist, integrieren wir zwar den beschreibenden Aspekt (in Form von Hallmark-Traits), lassen numerische Kalkulationen mit nötigen Variablen jedoch nicht außer Acht. 
@@ -93,8 +93,10 @@ nht (male oder female) +/- Trait = ht
 * nkg female = ht x ht x 22
 
 Nachdem wir nkg für den Protagonisten berechnet haben, ermitteln wir noch zwei Gewichts-Komponenten, die im Weiteren auf das Körpergewicht und somit auf das Corpus-Attribut einwirken. Dies sind die 
-**Muskelmasse (%mm)**  45%;  35% und der 
-**Körperfett-Anteil (%kf)**  15%;  25% (%-Werte wurden zur einfacheren Berechnung leicht modifiziert), wobei bei beiden Geschlechtern noch 40% für weniger spielrelevante Gewichtskomponenten (wie Knochen, Haut, Organe …) übrig bleiben (%rest). Da Muskelmasse (mm) und Körperfett (kf)dynamische Werte sind, die sich im Laufe des Lebens unseres Protagonisten verändern werden, addieren und subtrahieren wir bei Bedarf nur bei diesen Aspekten und summieren sie mit den restlichen 40% zu einem aktuell Körpergewicht (kg), respektive zum upge­dateten Corpus-Wert. Sollten in einem zukünftigen Ausbau-Stadium des Spiels weitere Körperkomponenten von Bedeutung sein, seien hier noch Skelett/Knochen (12% des nkg), Haut (6% des nkg) und Blut (8% des nkg) erwähnt.
+* **Muskelmasse (%mm)** male 45%; female 35% und der 
+* **Körperfett-Anteil (%kf)** male 15%; female 25% (%-Werte wurden zur einfacheren Berechnung leicht modifiziert), 
+
+wobei bei beiden Geschlechtern noch 40% für weniger spielrelevante Gewichtskomponenten (wie Knochen, Haut, Organe …) übrig bleiben (%rest). Da Muskelmasse (mm) und Körperfett (kf) dynamische Werte sind, die sich im Laufe des Lebens unseres Protagonisten verändern werden, addieren und subtrahieren wir bei Bedarf nur bei diesen Aspekten und summieren sie mit den restlichen 40% zu einem aktuell Körpergewicht (kg), respektive zum upge­dateten Corpus-Wert. Sollten in einem zukünftigen Ausbau-Stadium des Spiels weitere Körperkomponenten von Bedeutung sein, seien hier noch Skelett/Knochen (12% des nkg), Haut (6% des nkg) und Blut (8% des nkg) erwähnt.
 
 > _Beispiel: Nothburga‘s Normal-Körpergewicht beträgt (ht x ht x 22 = nkg oder 1,7 x 1,7 x 22 = 63,58) 63 kg. Davon entfallen (nkg x %mm = nmm oder 63 x 0,35 = 22,05) ~ 22 kg auf Muskelmasse und (nkg x %kf = nkf oder 63 x 0,25 = 15,75) ~15 kg auf Fettgewebe, während (nkg x %rest = rest oder 63 x 0,4 = 25,2) ~ 25 kg den Rest ihrer Körpermasse (Haut, Organe, Knochen, …) ausmachen._
 
