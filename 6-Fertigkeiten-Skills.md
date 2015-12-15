@@ -4,9 +4,9 @@ Dem entsprechend wollen wir wenige relevante Fertigkeiten so weit wie möglich f
 
 Mögliche relevante Fertigkeitsgruppen für HEMA Heroes wären:
 
-**Ringen** (als martialisches Spiel, kann man in HEMA Heroes bei Kampfskills durchaus grob differenzieren)
+**Ringen** (als martialisches Spiel, kann man in HEMA Heroes bei Kampfskills durchaus grob differenzieren, sodass wir zwischen unbewaffneten Kampf mit natürlichen Waffen, bewaffnetem Nahkampf und ballistischem Fernkampf unterscheiden), (mögliche Qualitäten: Würfe, Tritte, Faustschläge, Griffe, …)
 
-**Melée** (mögliche Qualitäten: Schwert, Langes Messer, Dolch, Speer, …)
+**Mêlée** (mögliche Qualitäten: Schwert, Langes Messer, Dolch, Speer, …)
 
 **Fernkampf** (Werfen, Bogen, Armbrust, …)
 
