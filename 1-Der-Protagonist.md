@@ -1,2 +1,2 @@
 # 1 Der Protagonist – die Spielfigur
-xxx
+Die Dokumente in diesem Kapitel beinhalten relevante Daten und Aspekte zur Spielfigur, wie Attribute, Fertigkeiten, Ausrüstung, etc., quasi seinen Charakterbogen.
