@@ -1,2 +1,2 @@
-# 2 Spielmechanik
+# Spielmechanik
 Einträge in diesem Kapitel betreffen die Interaktion des Protagonisten mit der Spielwelt
