@@ -1,3 +1,3 @@
-# 10 Kampfmechanik
+# 2 Kampfmechanik
 xxx
 > … Kapitel wird noch weiter ausgearbeitet
