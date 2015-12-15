@@ -1,0 +1,2 @@
+# Endgame
+Hier bestimmen wir, wie der Lebenspfad eines Protagonisten (oder einer ganzen Fechter-Dynastie) zu Ende geht, was auf seinem Grabstein steht und wie der Spieler belohnt oder angeregt wird, HEMA Heroes abermals zu spielen.
