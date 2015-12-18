@@ -52,7 +52,7 @@ Das Spiel wird mit der Maus gesteuert. Auf der Landkarte reist die Spielfigur an
 * **Gegner auf Nachbarfeld** – vom Gegner weg (disengage) kommt man langsamer als zum Gegner hin
 * …
 
-## Ereignisse
+## [Ereignisse](https://github.com/horstjens/hemaheroes/wiki/3.3.1-Arten-von-Ereignissen)
 Ereignisse treten auf der Karte zufällig oder als Konsequenz von Spielerentscheidungen auf. Es gibt vier Arten von Ereignissen:
 * **Mitteilung:** etwas passiert und hat Einfluss auf die Spielfigur oder auch nicht. Es ist keine Entscheidung nötig oder möglich. Danach kann es auch zu einem Kampf kommen
 * **Textereignis:** eine Entscheidung ist gefragt, das Ereignis wird durch diese Entscheidung oder jedenfalls innerhalb einer verzweigten Textkette abgeschlossen. Auch hier kann ein Kampf folgen.
