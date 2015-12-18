@@ -1,7 +1,7 @@
 # HEMA Heroes Design Document
 HEMA Heroes ist ein Rollenspiel mit roguelike Elementen, das die Karriere eines Fechters/einer Fechterin im späten Mittelalter nachzeichnet. Das Spiel kann in 1 – 2 Stunden durchgespielt werden, dank zufälliger Ereignisse und zahlreicher Entscheidungsmöglichkeiten ist die Spielerfahrung bei jeder Partie anders.
 
-# Spielwelt
+# [Spielwelt](https://github.com/horstjens/hemaheroes/wiki/3-Spielwelt)
 HEMA Heroes spielt in Wien und Niederösterreich in der Zeit zwischen etwa 1350 und 1450. Die historischen Abläufe werden nicht 1:1 wiedergegeben, Geschehnisse und Handlungsabläufe basieren aber auf historischen Quellen und sind als solche plausibel. Die Spielfigur begegnet historischen Persönlichkeiten und wird in Ereignisse verwickelt, die in diesem Zeitrahmen stattgefunden haben. Die Abfolge ist jedoch in jedem Spiel anders – teils zufallsgeneriert, teils durch die Entscheidungen des Spielers/der Spielerin beeinflusst.
 Auch Aberglaube und Zauberei kommen in realistischer Form im Spiel vor, da sie auch im Alltag der Menschen und damit in der Motivation ihres Handelns eine große Rolle gespielt haben. 
 
